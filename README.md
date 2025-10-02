@@ -1,6 +1,6 @@
 
 # Hospital Management
-![developer](https://img.shields.io/badge/Developed%20By%20%3A-Sumit%20Kumar-red)
+![developer](Rahul Pal)
 ---
 ## screenshots
 ### Homepage
@@ -72,10 +72,4 @@ https://myaccount.google.com/lesssecureapps
 - There should be at least one doctor in hospital before admitting patient. So first add doctor.
 - On update page of doctor/patient you must have to update password.
 
-## Disclaimer
-This project is developed for demo purpose and it's not supposed to be used in real application.
 
-## Feedback
-Any suggestion and feedback is welcome. You can message me on facebook
-- [Contact on Facebook](https://fb.com/sumit.luv)
-- [Subscribe my Channel LazyCoder On Youtube](https://youtube.com/lazycoders)
